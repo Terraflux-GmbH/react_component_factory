@@ -1,0 +1,85 @@
+{
+  "header": {
+      "logo": "Component Factory",
+      "nav": {
+        "menu1": "menu1",
+        "menu2": "menu2",
+        "menu3": "menu3"
+      },
+      "dropdown": {
+        "menu1": {
+          "submenu1": "submenu1",
+          "submenu2": "submenu2",
+          "submenu3": "submenu3",
+          "submenu4": "submenu4"
+        },
+        "menu3": {
+          "submenu5": "submenu5 Us",
+          "submenu6": "submenu6",
+          "submenu7": "submenu7",
+          "submenu8": "submenu8",
+          "submenu9": "submenu9"
+        }
+      },
+      "actions": {
+        "submenu10": "Sub Menu 10",
+        "submenu11": "Sub Menu 11"
+      }
+    },
+  "footer": {
+    "menu1": {
+      "heading": "menu1",
+      "submenu1": "submenu1",
+      "submenu8": "submenu8",
+      "menu2": "menu2"
+    },
+    "menu3": {
+      "heading": "menu3",
+      "submenu5": "submenu5 us",
+      "submenu6": "submenu6",
+      "submenu9": "submenu9"
+    },
+    "menu4": {
+      "heading": "menu4",
+      "submenu12": "submenu12",
+      "submenu13": "submenu13",
+      "submenu14": "submenu14",
+      "submenu15": "submenu15",
+      "submenu16": "submenu16"
+    },
+    "bottom": {
+      "submenu17": "Love from Component Factory. All rights reserved.",
+      "submenu18": "submenu18"
+    }
+  },
+  "hero": {
+    "headline": "Hey there! Welcome to the Component Factory, your one-stop destination for all things React components. Whether you're a seasoned developer or just starting out, our factory is here to provide you with high-quality, reusable components that will make your development process smoother and more efficient.",
+    "subtitle": "And we don't just stop at providing components. We also offer comprehensive documentation, tutorials, and a vibrant community to support you every step of the way. So, dive in, explore our collection, and let's build something amazing together!",
+    "cta": {
+      "primary": "Sign up",
+      "secondary": "Demo"
+    }
+  },
+  "feature": {
+    "label": "Lets componentize your development",
+    "heading": "React World = Components power x Reusability",
+    "subtitle": "We work to make frameworks that work for everyone.",
+    "items": {
+      "planning": {
+        "title": "React Library Agnostic Components Architecture",
+        "description": "Learn by doing",
+        "cta": "Learn more"
+      },
+      "destinations": {
+        "title": "Do not reinvent the wheel, reuse it",
+        "description": "Lets reuse as much as possible to save time and effort and focus on building the unique value of your product.",
+        "cta": "Learn more"
+      },
+      "optimize": {
+        "title": "Optimize Resources",
+        "description": "Do more with less. Focus on building the unique value of your product and let us take care of the rest.",
+        "cta": "Learn more"
+      }
+    }
+  }
+}

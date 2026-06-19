@@ -1,0 +1,127 @@
+.section {
+  position: relative;
+  width: 100%;
+  background: #f9f5ff;
+  overflow: hidden;
+  font-family: 'Inter', ui-sans-serif;
+}
+
+.accentLeft {
+  position: absolute;
+  left: 0;
+  top: 33%;
+  width: 6px;
+  height: 120px;
+  background: #d6bbfb;
+  border-radius: 0 4px 4px 0;
+}
+
+.accentRight {
+  position: absolute;
+  right: 0;
+  top: 25%;
+  width: 6px;
+  height: 120px;
+  background: #d6bbfb;
+  border-radius: 4px 0 0 4px;
+}
+
+.inner {
+  max-width: 896px;
+  margin: 0 auto;
+  padding: 64px 32px 48px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 24px;
+}
+
+.headline {
+  font-size: 36px;
+  font-weight: 700;
+  line-height: 44px;
+  color: #181d27;
+  margin: 0;
+}
+
+.subtitle {
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 24px;
+  color: #7f56d9;
+  max-width: 560px;
+  margin: 0;
+}
+
+.ctas {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.ctaSecondary {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 20px;
+  background: #ffffff;
+  border: 1px solid #e9eaeb;
+  border-radius: 100px;
+  font-family: 'Inter', ui-sans-serif;
+  font-size: 14px;
+  font-weight: 500;
+  color: #414651;
+  cursor: pointer;
+  transition: background 150ms ease;
+}
+
+.ctaSecondary:hover {
+  background: #f9f5ff;
+}
+
+.ctaPrimary {
+  padding: 10px 20px;
+  background: #7f56d9;
+  border: none;
+  border-radius: 100px;
+  font-family: 'Inter', ui-sans-serif;
+  font-size: 14px;
+  font-weight: 500;
+  color: #ffffff;
+  cursor: pointer;
+  transition: background 150ms ease;
+}
+
+.ctaPrimary:hover {
+  background: #6941c6;
+}
+
+.ctaIcon {
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  background: #e9d7fe;
+  display: inline-block;
+  flex-shrink: 0;
+}
+
+
+.media {
+  width: 100%;
+  margin-top: 24px;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.12);
+}
+
+@media (max-width: 768px) {
+  .headline {
+    font-size: 24px;
+    line-height: 32px;
+  }
+
+  .inner {
+    padding: 40px 20px 32px;
+  }
+}
